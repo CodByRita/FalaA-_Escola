@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fala Escola | O Seu Portal de Notícias</title>
+    <style>
+        /* Configurações Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        /* Cabeçalho e Navegação */
+        header {
+            background-color: #1a3a5a;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #0f5212;
+        }
+
+        /* Banner Principal (Hero Section) */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('reforma.png'); /* Troque pelo link da foto da sua escola */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        /* Grid de Notícias */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            border-left: 5px solid #1a3a5a;
+            padding-left: 15px;
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        /* Card de Notícia */
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            background-color: #ddd;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-tag {
+            background: #e1f5fe;
+            color: #0288d1;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px 0;
+            color: #1a3a5a;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #666;
+        }
+
+        /* Rodapé */
+        footer {
+            background: #1a3a5a;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav { display: none; } /* Esconde menu em telas pequenas para simplificar */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">FALA ESCOLA</div>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Eventos</a>
+            <a href="#">Projetos</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Bem-vindo ao Portal de Notícias</h1>
+        <p>Acompanhe tudo o que acontece na nossa comunidade escolar.</p>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Últimas Notícias</h2>
+        
+        <div class="news-grid">
+            <!-- Notícia 1 -->
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=500&q=60" alt="Estudantes" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">Educação</span>
+                    <h3>Feira de Ciências 2024</h3>
+                    <p>Confira os projetos inovadores apresentados pelos alunos do ensino médio nesta última sexta-feira.</p>
+                </div>
+            </article>
+
+            <!-- Notícia 2 -->
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=500&q=60" alt="Basquete" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">Esportes</span>
+                    <h3>Interclasses de Basquete</h3>
+                    <p>A final emocionante entre o 2º e o 3º ano definiu o novo campeão da temporada. Veja as fotos!</p>
+                </div>
+            </article>
+
+            <!-- Notícia 3 -->
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1454165833767-027eeed15c3e?auto=format&fit=crop&w=500&q=60" alt="Inscrições" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">Avisos</span>
+                    <h3>Matrículas Abertas</h3>
+                    <p>Fique atento aos prazos e documentos necessários para a rematrícula do próximo semestre.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Fala Escola - Jornalismo Estudantil Profissional</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; color: #aaa;">Desenvolvido pela Turma de Tecnologia</p>
+    </footer>
+
+</body>
+</html>
